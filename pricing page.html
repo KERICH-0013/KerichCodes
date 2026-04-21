@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pricing | KerichCodes – Transparent Plans for Web & Mobile</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;600;800&amp;family=Inter:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#3b82f6",
+                        "primary-dim": "#2563eb",
+                        "primary-fixed": "#60a5fa",
+                        "primary-fixed-dim": "#3b82f6",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed": "#000000",
+                        "primary-container": "#1e3a8a",
+                        "on-primary-container": "#bfdbfe",
+                        "secondary": "#22d3ee",
+                        "secondary-dim": "#06b6d4",
+                        "secondary-container": "#164e63",
+                        "on-secondary": "#000000",
+                        "on-secondary-container": "#cffafe",
+                        "surface-container-low": "#131313",
+                        "background": "#0e0e0e",
+                        "surface-dim": "#0e0e0e",
+                        "inverse-surface": "#fcf9f8",
+                        "inverse-primary": "#3b82f6",
+                        "tertiary-dim": "#f47786",
+                        "on-tertiary-fixed-variant": "#711227",
+                        "secondary-fixed": "#f1c1ff",
+                        "secondary-dim": "#d28aed",
+                        "error-container": "#a70138",
+                        "on-secondary-container": "#f1bfff",
+                        "tertiary": "#ff95a0",
+                        "surface-variant": "#262626",
+                        "inverse-on-surface": "#565555",
+                        "surface-bright": "#2c2c2c",
+                        "on-error-container": "#ffb2b9",
+                        "error-dim": "#d73357",
+                        "on-secondary-fixed": "#550e71",
+                        "on-error": "#490013",
+                        "on-surface": "#ffffff",
+                        "surface-container-highest": "#262626",
+                        "surface-container-high": "#201f1f",
+                        "on-surface-variant": "#adaaaa",
+                        "on-background": "#ffffff",
+                        "tertiary-fixed": "#ff909c",
+                        "surface": "#0e0e0e",
+                        "surface-container": "#1a1919",
+                        "on-tertiary-fixed": "#39000d",
+                        "outline-variant": "#484847",
+                        "error": "#ff6e84",
+                        "outline": "#777575",
+                        "secondary-fixed-dim": "#ebaeff",
+                        "on-tertiary-container": "#570018",
+                        "on-tertiary": "#680921",
+                        "tertiary-container": "#fe7e8e",
+                        "tertiary-fixed-dim": "#fa7c8b",
+                        "on-secondary-fixed-variant": "#753290",
+                        "surface-tint": "#3b82f6",
+                        "surface-container-lowest": "#000000",
+                        "on-primary-fixed": "#000000"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(38, 38, 38, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary/30">
+
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0e0e0e]/80 backdrop-blur-xl shadow-2xl shadow-black/50">
+    <div class="flex justify-between items-center px-6 md:px-8 py-4 max-w-7xl mx-auto">
+        <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-blue-400">terminal</span>
+            <span class="text-2xl font-black tracking-tighter text-white font-headline">KerichCodes</span>
+        </div>
+        <a href="mailto:labankipkoechkerich@gmail.com" class="text-neutral-300 hover:text-primary transition-colors font-semibold text-sm">Contact Us</a>
+    </div>
+</header>
+
+<main class="pt-32 pb-24 px-6 overflow-hidden">
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto mb-20 text-center md:text-left flex flex-col md:flex-row items-center justify-between gap-12">
+        <div class="max-w-2xl">
+            <h1 class="text-5xl md:text-7xl font-headline font-extrabold tracking-tighter leading-tight mb-6">
+                Get yourself<br/><span class="text-primary italic">the best pricing</span>
+            </h1>
+            <p class="text-on-surface-variant text-lg md:text-xl max-w-lg font-light leading-relaxed">
+                Simple, transparent plans for websites & mobile apps. No hidden fees.
+            </p>
+        </div>
+        <div class="relative w-full max-w-md aspect-square bg-surface-container-low rounded-3xl overflow-hidden shadow-2xl">
+            <div class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent z-10"></div>
+            <img class="w-full h-full object-cover" alt="Abstract 3D shapes representing digital pricing tiers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvvCjNDvnx2xzbSCoQnN6cqGhIVF-zqSP1g7KPv2x5af3_9YWgGnNIB3-xLjNMaDHG3kMe5n8d4fg8LWJhJtk0L_bSUALkYTbgqqutST92w1OGNqHmZal97Wzr1RKdTMxS6DzInAahHnFbR9OE4GJs0Lj58wPAx4dJXq7L2j_F3xsgw2OedqE7y3w8qicnQML8SHMdhq145-dQYMHRYCHCenJU0k7Qprn7RIiLjTZTxL1mXv0v4iG47sfDZaVfw-GIkZWDyJ2vDP8"/>
+        </div>
+    </section>
+
+    <!-- WEB DEVELOPMENT PLANS -->
+    <div class="max-w-7xl mx-auto mb-24">
+        <div class="text-center mb-12">
+            <span class="text-primary font-bold text-sm uppercase tracking-wider">Web Solutions</span>
+            <h2 class="text-3xl md:text-4xl font-headline font-bold mt-2">Website Development Plans</h2>
+            <p class="text-on-surface-variant mt-3">From business websites to full-featured corporate portals</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Basic Website Plan -->
+            <div class="bg-surface-container-low rounded-[2rem] p-8 flex flex-col border border-outline-variant/10 hover:translate-y-[-6px] transition-all duration-300">
+                <div class="mb-6">
+                    <span class="text-xs font-label uppercase tracking-widest text-on-surface-variant font-bold">Entry Phase</span>
+                    <h3 class="text-3xl font-headline font-bold mt-2">Basic Website</h3>
+                    <div class="mt-4 flex items-baseline gap-1">
+                        <span class="text-sm text-on-surface-variant">KES</span>
+                        <span class="text-5xl font-headline font-extrabold">15,000</span>
+                    </div>
+                </div>
+                <ul class="flex-grow space-y-4 mb-8">
+                    <li class="flex items-center gap-3 text-on-surface-variant"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>1–4 pages, responsive design</span></li>
+                    <li class="flex items-center gap-3 text-on-surface-variant"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>Simple layout & basic functionality</span></li>
+                    <li class="flex items-center gap-3 text-on-surface-variant"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>Contact form integration</span></li>
+                    <li class="flex items-center gap-3 text-on-surface-variant"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>Mobile-optimized</span></li>
+                </ul>
+                <a href="mailto:labankipkoechkerich@gmail.com?subject=Basic%20Website%20Plan%20Inquiry" class="w-full py-3 text-center rounded-full border border-outline-variant/30 font-semibold hover:bg-surface-container transition-colors">Choose Plan</a>
+            </div>
+
+            <!-- Standard Website Plan (Popular) -->
+            <div class="relative group">
+                <div class="absolute -inset-1 bg-gradient-to-b from-primary to-secondary rounded-[2rem] blur opacity-25 group-hover:opacity-40 transition duration-500"></div>
+                <div class="relative bg-surface-container-high rounded-[2rem] p-8 flex flex-col h-full shadow-2xl">
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="text-xs font-label uppercase tracking-widest text-primary font-bold">Professional</span>
+                        <span class="bg-primary/10 text-primary text-[10px] px-3 py-1 rounded-full font-bold">POPULAR</span>
+                    </div>
+                    <h3 class="text-3xl font-headline font-bold mt-2">Standard Website</h3>
+                    <div class="mt-4 flex items-baseline gap-1 text-primary">
+                        <span class="text-sm">KES</span>
+                        <span class="text-5xl font-headline font-extrabold">30,000</span>
+                    </div>
+                    <ul class="flex-grow space-y-4 my-8">
+                        <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>6–8 pages, custom design</span></li>
+                        <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>UI/UX design & database integration</span></li>
+                        <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>Domain & hosting setup assistance</span></li>
+                        <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>Basic SEO & performance optimization</span></li>
+                    </ul>
+                    <a href="mailto:labankipkoechkerich@gmail.com?subject=Standard%20Website%20Plan%20Inquiry" class="w-full py-3 text-center rounded-full bg-primary text-on-primary font-bold hover:bg-primary-dim transition-colors shadow-lg">choose plan</a>
+                </div>
+            </div>
+
+            <!-- Business Website Plan -->
+            <div class="bg-surface-container-low rounded-[2rem] p-8 flex flex-col border border-outline-variant/10 hover:translate-y-[-6px] transition-all duration-300">
+                <div class="mb-6">
+                    <span class="text-xs font-label uppercase tracking-widest text-on-surface-variant font-bold">Corporate</span>
+                    <h3 class="text-3xl font-headline font-bold mt-2">Business Plus</h3>
+                    <div class="mt-4 flex items-baseline gap-1">
+                        <span class="text-sm text-on-surface-variant">KES</span>
+                        <span class="text-5xl font-headline font-extrabold">50,000</span>
+                    </div>
+                </div>
+                <ul class="flex-grow space-y-4 mb-8">
+                    <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>Full corporate website (10+ pages)</span></li>
+                    <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>Advanced SEO & e‑commerce ready</span></li>
+                    <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>Content management system (CMS)</span></li>
+                    <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>Priority support & training</span></li>
+                </ul>
+                <a href="mailto:labankipkoechkerich@gmail.com?subject=Business%20Website%20Plan%20Inquiry" class="w-full py-3 text-center rounded-full border border-outline-variant/30 font-semibold hover:bg-surface-container transition-colors">Choose plan</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MOBILE APP DEVELOPMENT PLANS -->
+    <div class="max-w-7xl mx-auto mb-24">
+        <div class="text-center mb-12">
+            <span class="text-primary font-bold text-sm uppercase tracking-wider">Mobile Solutions</span>
+            <h2 class="text-3xl md:text-4xl font-headline font-bold mt-2">App Development Plans</h2>
+            <p class="text-on-surface-variant mt-3">iOS & Android apps tailored to your business needs</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Basic App Plan -->
+            <div class="bg-surface-container-low rounded-[2rem] p-8 flex flex-col border border-outline-variant/10 hover:translate-y-[-6px] transition-all duration-300">
+                <div class="mb-6">
+                    <span class="text-xs font-label uppercase tracking-widest text-on-surface-variant font-bold">Starter App</span>
+                    <h3 class="text-3xl font-headline font-bold mt-2">Basic App</h3>
+                    <div class="mt-4 flex items-baseline gap-1">
+                        <span class="text-sm text-on-surface-variant">KES</span>
+                        <span class="text-5xl font-headline font-extrabold">15,000</span>
+                    </div>
+                </div>
+                <ul class="flex-grow space-y-4 mb-8">
+                    <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>3–6 screens, simple UI</span></li>
+                    <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>No complex backend required</span></li>
+                    <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>Basic functionality & forms</span></li>
+                    <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>One platform (iOS or Android)</span></li>
+                </ul>
+                <a href="mailto:labankipkoechkerich@gmail.com?subject=Basic%20App%20Plan%20Inquiry" class="w-full py-3 text-center rounded-full border border-outline-variant/30 font-semibold hover:bg-surface-container transition-colors">Choose Plan</a>
+            </div>
+
+            <!-- Standard App Plan (Popular) -->
+            <div class="relative group">
+                <div class="absolute -inset-1 bg-gradient-to-b from-primary to-secondary rounded-[2rem] blur opacity-25 group-hover:opacity-40 transition duration-500"></div>
+                <div class="relative bg-surface-container-high rounded-[2rem] p-8 flex flex-col h-full shadow-2xl">
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="text-xs font-label uppercase tracking-widest text-primary font-bold">Professional</span>
+                        <span class="bg-primary/10 text-primary text-[10px] px-3 py-1 rounded-full font-bold">POPULAR</span>
+                    </div>
+                    <h3 class="text-3xl font-headline font-bold mt-2">Standard App</h3>
+                    <div class="mt-4 flex items-baseline gap-1 text-primary">
+                        <span class="text-sm">KES</span>
+                        <span class="text-5xl font-headline font-extrabold">40,000</span>
+                    </div>
+                    <ul class="flex-grow space-y-4 my-8">
+                        <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>7–15 screens, clean UI/UX</span></li>
+                        <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>User login & Firebase/database</span></li>
+                        <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>API integration & push notifications</span></li>
+                        <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>Both iOS & Android versions</span></li>
+                    </ul>
+                    <a href="mailto:labankipkoechkerich@gmail.com?subject=Standard%20App%20Plan%20Inquiry" class="w-full py-3 text-center rounded-full bg-primary text-on-primary font-bold hover:bg-primary-dim transition-colors shadow-lg">Choose plan</a>
+                </div>
+            </div>
+
+            <!-- Advanced App Plan -->
+            <div class="bg-surface-container-low rounded-[2rem] p-8 flex flex-col border border-outline-variant/10 hover:translate-y-[-6px] transition-all duration-300">
+                <div class="mb-6">
+                    <span class="text-xs font-label uppercase tracking-widest text-on-surface-variant font-bold">Enterprise Level</span>
+                    <h3 class="text-3xl font-headline font-bold mt-2">Advanced App</h3>
+                    <div class="mt-4 flex items-baseline gap-1">
+                        <span class="text-sm text-on-surface-variant">KES</span>
+                        <span class="text-5xl font-headline font-extrabold">60,000</span>
+                    </div>
+                </div>
+                <ul class="flex-grow space-y-4 mb-8">
+                    <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>Full‑scale app with custom backend</span></li>
+                    <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>M‑Pesa / Stripe payment integration</span></li>
+                    <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>Admin dashboard & analytics</span></li>
+                    <li class="flex items-center gap-3"><span class="material-symbols-outlined text-primary text-sm">check_circle</span><span>Priority support & maintenance</span></li>
+                </ul>
+                <a href="mailto:labankipkoechkerich@gmail.com?subject=Advanced%20App%20Plan%20Inquiry" class="w-full py-3 text-center rounded-full border border-outline-variant/30 font-semibold hover:bg-surface-container transition-colors">choose this plan</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ & CTA Section -->
+    <section class="max-w-7xl mx-auto mt-20">
+        <h2 class="text-3xl md:text-4xl font-headline font-bold mb-10 tracking-tight">Frequently Asked</h2>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+            <div class="md:col-span-2 bg-surface-container p-8 rounded-3xl flex flex-col justify-between h-auto md:h-[300px]">
+                <span class="material-symbols-outlined text-4xl text-primary mb-4">speed</span>
+                <div>
+                    <h4 class="text-xl font-bold mb-2">Performance Standards</h4>
+                    <p class="text-on-surface-variant text-sm leading-relaxed">Our systems are architected for sub‑second load times and 99.9% uptime, utilizing edge computing networks.</p>
+                </div>
+            </div>
+            <div class="bg-surface-container-low rounded-2xl p-5 flex flex-col border border-outline-variant/5 h-auto">
+                <h4 class="text-base font-bold">Payment Methods</h4>
+                <p class="text-on-surface-variant text-xs mt-2 leading-relaxed">Bank Transfer, M‑Pesa, Credit/Debit cards, and crypto options available.</p>
+            </div>
+            <div class="bg-surface-container-low rounded-2xl p-5 flex flex-col border border-outline-variant/5 h-auto">
+                <h4 class="text-base font-bold">Delivery Time</h4>
+                <p class="text-on-surface-variant text-xs mt-2 leading-relaxed">Starter: 5–7 days<br/>Standard: 2–3 weeks<br/>Enterprise: custom timeline</p>
+            </div>
+            <div class="md:col-span-4 glass-panel p-8 rounded-3xl border border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+                <div>
+                    <h3 class="text-2xl font-bold mb-1">Need a custom quote?</h3>
+                    <p class="text-on-surface-variant">Complex integrations, white-label solutions, or dedicated team? Let's talk.</p>
+                </div>
+                <a href="mailto:labankipkoechkerich@gmail.com?subject=Custom%20Quote%20Request" class="bg-white text-black px-8 py-3 rounded-full font-bold hover:bg-zinc-200 transition-colors whitespace-nowrap">Book a Consultation →</a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-[#0e0e0e] w-full py-12 px-6 mt-12">
+    <div class="flex flex-col md:flex-row justify-between items-center gap-6 max-w-7xl mx-auto border-t border-zinc-800/30 pt-12">
+        <div class="flex flex-col items-center md:items-start gap-2">
+            <span class="text-lg font-bold text-white font-headline">KerichCodes</span>
+            <p class="font-body text-xs text-zinc-500">© 2026 KERICHCODES. #TheBetterSolution</p>
+        </div>
+        <div class="flex gap-8">
+            <a href="#" class="text-zinc-500 hover:text-white transition-colors text-xs font-medium">Architecture</a>
+            <a href="#" class="text-zinc-500 hover:text-white transition-colors text-xs font-medium">Privacy</a>
+            <a href="#" class="text-zinc-500 hover:text-white transition-colors text-xs font-medium">System Status</a>
+        </div>
+    </div>
+</footer>
+
+<!-- ========== HOME BUTTON (CENTERED, WITHIN DOCUMENT FLOW, AFTER SCROLLING) ========== -->
+<div class="flex justify-center py-8 pb-16">
+    <a href="Homepage.html" class="flex items-center justify-center gap-2 bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-semibold py-3 px-8 rounded-full shadow-lg transition-all duration-200">
+        <span class="material-symbols-outlined text-xl">home</span>
+        <span>Back to Home</span>
+    </a>
+</div>
+
+</body>
+</html>
